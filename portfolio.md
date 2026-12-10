@@ -1,7 +1,7 @@
 ---
 name: Isles Builder
 tagline: Calcolatore di danni e gestore di build
-description: Applicazione web che modella l'intera pipeline di danno di Isles e l'albero delle abilità, così una build si ottimizza invece di indovinarla. JavaScript puro, nessun framework, 450 test automatici.
+description: Strumento web per ottimizzare le build: modella l'intera pipeline di danno di Isles e l'albero delle abilità, così una build si confronta con numeri veri invece che a sensazione. JavaScript puro, nessun framework, 450 test automatici.
 highlight: 15 step di calcolo · 450 test
 stack:
   - JavaScript
@@ -14,13 +14,15 @@ status: active
 
 ## Contesto
 
-In Isles, un gioco in cui si costruisce il proprio personaggio con armi, armature, accessori ed elisir, le build si facevano a intuito. Il problema è che il danno finale dipende da una catena lunga: danno base, elemento, power, mastery, critici, burst, attacchi speciali, augment e difese del nemico. Sbagliare l'ordine dei fattori cambia il risultato.
+In Isles, un gioco dove costruisci il tuo personaggio con armi, armature, accessori ed elisir, le combinazioni sono migliaia e le build si facevano a intuito. Il problema è che il danno finale dipende da una catena lunga: danno base, elemento, power, mastery, critici, burst, attacchi speciali, augment e difese del nemico. Sbagliare l'ordine dei fattori cambia il risultato.
 
 Ho costruito un calcolatore che modella quella catena per intero e include l'albero delle abilità, così si confrontano due build con numeri veri invece che a sensazione.
 
 ## Il mio ruolo
 
 Progetto personale, interamente mio: modello dei dati, pipeline di calcolo, interfaccia, condivisione delle build e test.
+
+È il progetto dove ho imparato a mettere sotto test una logica complicata: i dati sono fortemente interdipendenti e la logica che li lega va prima scoperta, poi codificata. Qui è tutto tradotto in 450 casi automatici.
 
 ## Screenshot
 
