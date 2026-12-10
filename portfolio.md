@@ -1,7 +1,7 @@
 ---
 name: Isles Builder
 tagline: Calcolatore di danni e gestore di build
-description: Strumento web per ottimizzare le build: modella l'intera pipeline di danno di Isles e l'albero delle abilità, così una build si confronta con numeri veri invece che a sensazione. JavaScript puro, nessun framework, 450 test automatici.
+description: Strumento web per ottimizzare le build, che modella l'intera pipeline di danno di Isles e l'albero delle abilità, così una build si confronta con numeri veri invece che a sensazione. JavaScript puro, nessun framework, 450 test automatici.
 highlight: 15 step di calcolo · 450 test
 stack:
   - JavaScript
