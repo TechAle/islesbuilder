@@ -10,6 +10,8 @@ languages: [JavaScript]
 types: [frontend, tool, game]
 priority: 3
 status: active
+start_date: 2026-10
+end_date: 2026-11
 ---
 
 ## Contesto
