@@ -9,7 +9,7 @@ stack:
 languages: [JavaScript]
 types: [frontend, tool, game]
 priority: 3
-status: active
+status: finished
 start_date: 2026-10
 end_date: 2026-11
 ---
