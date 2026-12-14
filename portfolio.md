@@ -1,18 +1,19 @@
 ---
 name: Isles Builder
-tagline: Calcolatore di danni e gestore di build
-description: Strumento web per ottimizzare le build, che modella l'intera pipeline di danno di Isles e l'albero delle abilità, così una build si confronta con numeri veri invece che a sensazione. JavaScript puro, nessun framework, 450 test automatici.
-highlight: 15 step di calcolo · 450 test
+tagline: Calcolatore di danni con 450 test automatici
+description: Strumento web in JavaScript puro che modella l'intera pipeline di danno di un gioco, 15 passaggi, con albero delle abilità e confronto tra build. 450 test automatici con Vitest e jsdom, nessun framework.
+highlight: 15 step · 450 test · 77% copertura
 stack:
-  - JavaScript
-  - Vitest
-languages: [JavaScript]
+  linguaggi: [JavaScript]
+  devops: [GitHub Actions, Vitest]
 types: [frontend, tool, game]
 priority: 3
 status: finished
 start_date: 2026-10
 end_date: 2026-11
 ---
+
+Quindici passaggi di calcolo, 450 test e un'interfaccia che mostra perché una build fa più danno di un'altra.
 
 ## Contesto
 
